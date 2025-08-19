@@ -1,0 +1,10 @@
+[package]
+name = "mathematica"
+version = "0.1.0"
+entrypoint = "src/lib.typ"
+authors = ["Emanuel"]
+repository = "https://github.com/emsquid/mathematica"
+categories = ["components", "utility"]
+disciplines = ["mathematics"]
+keywords = ["mathematics"]
+license = "MIT"
